@@ -1,0 +1,8 @@
+frames/
+build/
+nbproject/private/
+*.mp4
+*.bin
+*.gba
+*.elf
+*.o
